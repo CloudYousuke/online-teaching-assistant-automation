@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/requirements.txt
+!/docs/
+!/docs/*.md
+!/mathcheck/
+!/mathcheck/*.py
+!/tests/
+!/tests/test_*.py
+!/assets/
+!/assets/sample.png
